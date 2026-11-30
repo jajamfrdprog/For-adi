@@ -1,0 +1,7 @@
+The website currently uses still Snoopy artwork and CSS rain; it does not load videos.
+The uploaded Pinterest 1084734260252085235.mp4 file is kept here but is unused.
+
+To use an optional animated rain GIF, set artwork.rainGif near the top of ../script.js:
+  rainGif: "videos/rain-background.gif"
+
+Otherwise, leave rainGif empty to use the built-in CSS rain effect.

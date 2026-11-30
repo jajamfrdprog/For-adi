@@ -1,0 +1,9 @@
+The current assets are connected:
+  snoopy 2.jpg -> opening background artwork
+  snoopy.jpg -> hero illustration
+
+To use different artwork, update these fields near the top of ../../script.js:
+  snoopyImage: "images/snoopy/your-opening-image.jpg"
+  heroSnoopyImage: "images/snoopy/your-hero-image.png"
+
+Use artwork files you have permission to use.
